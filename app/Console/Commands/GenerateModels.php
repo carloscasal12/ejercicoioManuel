@@ -40,6 +40,12 @@ class GenerateModels extends Command
             );
             //php artisan make:model $resource -fms
         }
+        private function getStringFillalable(string $fields){
+            $substring = substr($fields,strpos($fields,",")+1);
+    }
+    {
+
+    }
         $this->info('Models generados');
         //
     }

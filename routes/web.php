@@ -55,8 +55,7 @@ Route::middleware('auth')->group(function () {
 //Actualizacion
     Route::get("{resource}/{id}/edit", [CrudController::class, "edit"])->name("crud.edit");
     Route::put("{resource}/{id}", [CrudController::class, "update"])->name("crud.update");
-})
-
+});
 
 
 
